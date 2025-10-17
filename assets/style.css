@@ -281,7 +281,7 @@ footer .text{
     border-radius: 5px;
     outline-color: transparent;
     border: 1px solid var(--input-br);
-    padding: 8px 15px;
+    padding: 10px 15px;
     margin: 8px auto;
     display: block;
     width: 100%;
